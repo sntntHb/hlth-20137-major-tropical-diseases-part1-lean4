@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20137: Grand Challenges in Major Tropical Diseases, Syndemic Mortality, and Community Screening",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20137: Grand Challenges in Major Tropical Diseases (Barreto-Duarte et al., Front. Tropical Diseases 2022)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "tropical-diseases",
+    "global-health",
+    "syndemics",
+    "hlth-20137"
+  ]
+}
